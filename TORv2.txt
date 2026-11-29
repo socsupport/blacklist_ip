@@ -109,3 +109,4 @@
 84.212.206.202 #Blocking by Andi - Malicious TOR
 107.172.111.142 #Blocking by Andi - Malicious TOR
 23.128.248.168 #Blocking by Andi - Malicious TOR
+45.9.168.56 #Blocking by Andi - Malicious TOR
