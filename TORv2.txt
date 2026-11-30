@@ -1,3 +1,5 @@
+96.44.160.134 #Blocking by Vernandy - IP TOR
+23.191.200.104 #Blocking by Vernandy - IP TOR
 186.80.29.90 #Blocking by ALan - IP malicious anomaly 
 168.222.241.36 #Blocking by Alan - IP TOR
 23.191.200.65 #Blocking by Ver - IP TOR
