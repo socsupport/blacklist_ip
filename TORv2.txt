@@ -87,6 +87,7 @@
 188.37.75.97 #blocking by Rey - malicious anomaly login
 190.110.44.125 #blocking by Rey - malicious anomaly login
 131.161.85.106 #blocking by Rey - malicious anomaly login
+46.173.114.45 #blocking by Rey - malicious anomaly login
 23.191.200.110 #Blocking by Rey - Malicious TOR 
 23.191.200.37 #Blocking by Rey - Malicious TOR
 137.220.120.168 #Blocking by Rey - Malicious TOR
