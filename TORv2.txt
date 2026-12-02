@@ -1,5 +1,4 @@
 45.85.146.76 #Blocking by Noor - IP WAF
-mercubuana.ac.id #test aja
 212.227.191.249 #Blocking by Noor - IP TOR
 46.248.205.203 #Blocking by Vernandy - IP TOR
 96.44.160.134 #Blocking by Vernandy - IP TOR
