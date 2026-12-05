@@ -1,3 +1,5 @@
+23.191.200.88 #Blocking by Alan - IP TOR
+23.191.200.35 #Blocking by Alan - IP TOR
 23.191.200.85 #Blocking by Alan - IP TOR
 156.225.1.112 #blocking by Vernandy - ET DROP Dshield Group 1
 150.40.126.181 #Blocking by Vernandy - IP TOR
