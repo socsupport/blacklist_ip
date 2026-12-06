@@ -1,3 +1,4 @@
+157.100.143.4 #Blocking by Alan - IP Anomaly login
 195.20.205.214 #Blocing By Vernandy - IP TOR
 23.191.200.88 #Blocking by Alan - IP TOR
 23.191.200.35 #Blocking by Alan - IP TOR
