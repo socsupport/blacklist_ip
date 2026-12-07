@@ -135,3 +135,6 @@
 45.184.85.18 #Blocking by Andi - Malicious IP Malware
 45.9.168.93 #Blocking by Andi - Malicious TOR
 1.2.237.243 #Blocking by Andi - Malicious TOR
+152.53.32.167 #Blocking by Andi - Malicious TOR
+147.90.234.88 #Blocking by Andi - Malicious TOR
+206.206.192.178 #Blocking by Andi - Malicious TOR
