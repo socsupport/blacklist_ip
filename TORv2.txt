@@ -1,3 +1,4 @@
+196.70.169.128 #Blocking by NOor - IP WAF
 23.191.200.46 #Blocking by Noor - IP TOR
 185.225.69.225 #Blocking by Noor - IP TOR
 157.100.143.4 #Blocking by Alan - IP Anomaly login
