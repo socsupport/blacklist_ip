@@ -1,3 +1,5 @@
+23.134.76.232 #Blocking by Noor - IP TOR
+23.191.200.123 #Blocking by Noor - IP TOR
 196.70.169.128 #Blocking by NOor - IP WAF
 23.191.200.46 #Blocking by Noor - IP TOR
 185.225.69.225 #Blocking by Noor - IP TOR
