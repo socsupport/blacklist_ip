@@ -1,3 +1,5 @@
+138.226.243.223 #Blocking by Noor - IP TOR
+23.191.200.40 #Blocking by Noor - IP TOR
 23.191.200.77 #Blocking by Alan - IP TOR
 190.107.22.172 #Blocking by Alan - IP Anomaly login
 23.191.200.111 #Blocking by Alan - IP TOR
