@@ -1,3 +1,4 @@
+190.107.22.172 #Blocking by Alan - IP Anomaly login
 23.191.200.111 #Blocking by Alan - IP TOR
 23.134.76.232 #Blocking by Noor - IP TOR
 23.191.200.123 #Blocking by Noor - IP TOR
