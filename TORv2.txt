@@ -110,6 +110,10 @@
 20.46.43.126 #Blocking by Noor Saputri - ioc on Window RCE (CVE-2026-119977)Exploited in the Wild
 45.144.52.239 #blocking by vernandy
 31.59.160.24 #blocking by Rey - malicious anomaly login
+166.88.100.226 #Blocking by Rey - CVE-2026-147577 (CVSS score: 9.6)
+13.193.195.208 #Blocking by Rey - CVE-2026-147577 (CVSS score: 9.6)
+96.126.191.254 #Blocking by Rey - CVE-2026-147577 (CVSS score: 9.6)
+107.149.105.246 #Blocking by Rey - CVE-2026-147577 (CVSS score: 9.6)
 188.37.75.97 #blocking by Rey - malicious anomaly login
 190.110.44.125 #blocking by Rey - malicious anomaly login
 131.161.85.106 #blocking by Rey - malicious anomaly login
