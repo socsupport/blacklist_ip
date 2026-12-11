@@ -1,3 +1,4 @@
+45.138.12.32 #Blocking by Alan - IP WAF
 2.56.119.122 #Blocking by Alan - IP TOR
 23.191.200.71 #Blocking by Alan - IP TOR
 23.191.200.59 #Blocking by Alan - IP TOR
