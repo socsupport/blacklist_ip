@@ -1,3 +1,14 @@
+103.20.214.122 #Blocking by Noor - IP DDos
+116.206.252.207 #Blocking by Noor - IP DDos
+116.206.253.57 #Blocking by Noor - IP DDos
+116.206.254.67 #Blocking by Noor - IP DDos
+167.235.211.211 #Blocking by Noor - IP DDos
+182.61.59.215 #Blocking by Noor - IP DDos
+185.229.190.98 #Blocking by Noor - IP DDos
+42.120.22.211 #Blocking by Noor - IP DDos
+5.202.6.181 #Blocking by Noor - IP DDos
+80.87.206.89 #Blocking by Noor - IP DDos
+91.98.107.142 #Blocking by Noor - IP DDos
 172.245.84.5 #Blocking by Noor - IP TOR
 193.176.84.29 #Blocking by Noor - IP Anomaly Login
 23.191.200.38  #Blocking by Noor - IP TOR
