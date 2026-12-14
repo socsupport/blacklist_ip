@@ -1,3 +1,4 @@
+193.176.84.29 #Blocking by Noor - IP Anomaly Login
 23.191.200.38  #Blocking by Noor - IP TOR
 141.255.167.132 #Blocking by Noor - IP TOR
 46.165.194.73 #Blocking by Noor - IP TOR
