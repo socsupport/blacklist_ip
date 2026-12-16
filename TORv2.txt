@@ -1,3 +1,4 @@
+45.138.12.70 #Blocking by Alan - IP TOR
 2.27.234.93 #Blocking by Ver - IP TOR - APT Related
 103.20.214.122 #Blocking by Noor - IP DDos
 38.143.66.60 #Blocking by Deka - CVE-2026-142748 NemesIIS IIS RCE Exploitation
