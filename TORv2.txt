@@ -1,5 +1,6 @@
 2.27.234.93 #Blocking by Ver - IP TOR - APT Related
 103.20.214.122 #Blocking by Noor - IP DDos
+79.124.60.210 #Blocking by Deka - CAIRN Campaign Trendmicro NDR
 116.206.252.207 #Blocking by Noor - IP DDos
 116.206.253.57 #Blocking by Noor - IP DDos
 116.206.254.67 #Blocking by Noor - IP DDos
