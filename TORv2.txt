@@ -1,5 +1,12 @@
 2.27.234.93 #Blocking by Ver - IP TOR - APT Related
 103.20.214.122 #Blocking by Noor - IP DDos
+38.143.66.60 #Blocking by Deka - CVE-2026-142748 NemesIIS IIS RCE Exploitation
+178.128.46.165 #Blocking by Deka - CVE-2026-142748 NemesIIS IIS RCE Exploitation
+134.209.214.41 #Blocking by Deka - CVE-2026-142748 NemesIIS IIS RCE Exploitation
+38.91.106.5 #Blocking by Deka - CVE-2026-142748 NemesIIS IIS RCE Exploitation
+146.70.14.25 #Blocking by Deka - CVE-2026-142748 NemesIIS IIS RCE Exploitation
+134.209.196.5 #Blocking by Deka - CVE-2026-142748 NemesIIS IIS RCE Exploitation
+102.220.160.82 #Blocking by Deka - CVE-2026-142748 NemesIIS IIS RCE Exploitation
 79.124.60.210 #Blocking by Deka - CAIRN Campaign Trendmicro NDR
 116.206.252.207 #Blocking by Noor - IP DDos
 116.206.253.57 #Blocking by Noor - IP DDos
