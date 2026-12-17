@@ -1,3 +1,10 @@
+100.42.29.161 #Blocking by Noor - IP TOR
+147.90.235.20 #Blocking by Noor - IP TOR
+150.40.102.57 #Blocking by Noor - IP TOR
+92.118.39.123 #Blocking by Noor - IP TOR
+100.42.29.161 #Blocking by Noor - IP TOR
+147.90.235.20 #Blocking by Noor - IP TOR
+150.40.102.57 #Blocking by Noor - IP TOR
 38.143.66.60 # Blocking by Noor - NemesIIS (CVE-2026-142748) exploitation targets ASP.NET machine keys | SOPHOS
 164.92.211.43 #Blocking by Alan - IP DDos
 198.7.120.173 #Blocking by Alan - IP WAF
