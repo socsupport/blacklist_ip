@@ -1,3 +1,4 @@
+38.143.66.60 # Blocking by Noor - NemesIIS (CVE-2026-142748) exploitation targets ASP.NET machine keys | SOPHOS
 164.92.211.43 #Blocking by Alan - IP DDos
 198.7.120.173 #Blocking by Alan - IP WAF
 45.138.12.70 #Blocking by Alan - IP TOR
