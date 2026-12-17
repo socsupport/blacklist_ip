@@ -1,3 +1,4 @@
+169.40.151.10 #BLocking by noor - ip reverse hell
 103.17.154.193 #Blocking by Alan - IP TOR
 150.40.125.105 #Blocking by Noor - IP TOR
 100.42.29.161 #Blocking by Noor - IP TOR
