@@ -6,6 +6,7 @@
 147.90.235.20 #Blocking by Noor - IP TOR
 150.40.102.57 #Blocking by Noor - IP TOR
 92.118.39.123 #Blocking by Noor - IP TOR
+96.44.159.204 #Blocking by Noor - IP TOR
 100.42.29.161 #Blocking by Noor - IP TOR
 147.90.235.20 #Blocking by Noor - IP TOR
 150.40.102.57 #Blocking by Noor - IP TOR
