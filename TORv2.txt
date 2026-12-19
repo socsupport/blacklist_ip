@@ -1,3 +1,4 @@
+23.94.139.112 #Blocking by Alan - IP WAF
 23.191.200.82 #Blocking by Alan - IP TOR
 47.243.29.3 #Blocking by Alan - IP Threat Intelligence Sweeping
 169.40.151.10 #BLocking by noor - ip reverse hell
