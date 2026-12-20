@@ -1,3 +1,9 @@
+150.40.125.112 #Blocking by Ver - IP TOR
+194.15.113.102 #Blocking by Ver - IP TOR
+103.17.153.219 #Blocking by Ver - IP TOR
+194.15.113.102 #Blocking by Ver - IP TOR
+103.17.153.219 #Blocking by Ver - IP TOR
+103.17.154.199 #Blocking by Ver - IP TOR
 194.15.113.171 #Blocking by Alan - IP TOR
 103.17.154.197 #Blocking by Alan - IP TOR
 66.63.170.103 #Blocking by Alan - IP TOR
