@@ -1,3 +1,4 @@
+114.55.54.133 #Blocking by Alan - IP WAF
 23.191.200.41 #Blocking by Alan - IP TOR
 23.191.200.68 #Blocking by Alan - IP TOR
 150.40.125.112 #Blocking by Ver - IP TOR
