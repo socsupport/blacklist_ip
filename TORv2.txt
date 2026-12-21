@@ -1,3 +1,4 @@
+192.236.157.71 #Blocking by Noor - IP WAF
 167.160.177.122 #Blocking by Noor - IP TOR
 114.55.54.133 #Blocking by Alan - IP WAF
 23.191.200.41 #Blocking by Alan - IP TOR
