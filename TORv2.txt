@@ -4,6 +4,7 @@
 23.191.200.41 #Blocking by Alan - IP TOR
 23.191.200.68 #Blocking by Alan - IP TOR
 150.40.125.112 #Blocking by Ver - IP TOR
+103.163.138.8 #Blocking by Ver - IP TOR
 194.15.113.102 #Blocking by Ver - IP TOR
 103.17.153.219 #Blocking by Ver - IP TOR
 194.15.113.102 #Blocking by Ver - IP TOR
