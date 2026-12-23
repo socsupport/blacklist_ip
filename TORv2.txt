@@ -244,4 +244,3 @@
 206.206.192.178 #Blocking by Andi - Malicious TOR
 209.126.6.227 #Blocking by Andi - Malicious IP Malware
 78.159.121.136 #Blocking by Andi - Malicious TOR
-178.128.57.174 #Blocking by Andi - IP WAF
