@@ -1,3 +1,4 @@
+45.194.92.202 #Blocking by ver - IP TOR 20:47 251226
 103.17.154.198 #Blocking by ver - IP TOR 15:12 251226
 104.168.0.177  #Blocking by Noor - IP TOR
 103.17.153.218 #Blocking by Noor - IP TOR
