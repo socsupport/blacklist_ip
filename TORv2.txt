@@ -1,3 +1,6 @@
+107.175.218.6 #Blocking by Alan - IP TOR
+23.191.200.112 #Blocking by Alan - IP TOR
+23.191.200.97 #Blocking by Alan - IP TOR
 103.17.154.194 #Blocking by Alan - IP TOR
 178.128.57.174 #Blocking by Alan - IP WAF
 34.73.155.12 #Blocking by Alan - IP WAF
