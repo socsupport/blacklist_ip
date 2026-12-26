@@ -1,3 +1,6 @@
+147.90.235.22 #Blocking by Alan - IP TOR
+103.17.154.219 #Blocking by Alan - IP TOR
+147.90.235.22 #Blocking by Alan - IP TOR
 107.175.218.6 #Blocking by Alan - IP TOR
 23.191.200.112 #Blocking by Alan - IP TOR
 23.191.200.97 #Blocking by Alan - IP TOR
