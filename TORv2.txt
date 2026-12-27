@@ -6,6 +6,8 @@
 103.17.154.223 #Blocking by Noor - IP TOR
 192.255.201.6 #Blocking by Noor - IP TOR
 103.17.153.220 #Blocking by Alan - IP TOR
+150.40.125.113 #Blocking by Alan - IP TOR
+23.134.76.164 #Blocking by Alan - IP TOR
 103.17.154.201 #Blocking by Alan - IP TOR
 107.172.76.168 #Blocking by Alan - IP TOR
 23.128.248.171 #Blocking by Alan - IP TOR
