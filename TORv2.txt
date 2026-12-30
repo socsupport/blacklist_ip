@@ -1,3 +1,4 @@
+85.155.14.11 #Blocking by Alan - Web App Attack
 23.106.249.52 #Blocking by Alan - IP Anomaly login
 216.203.20.50 #Blocking by Noor - IP TOR
 146.71.20.140 #Blocking by Noor - CVE-2022-40684 Fortinet Appliance Auth bypass
