@@ -1,3 +1,5 @@
+107.172.125.210 #Blocking by Alan - IP TOR
+94.249.177.104 #Blocking by Alan - IP TOR
 103.17.154.204 #Blocking by Alan - IP TOR
 103.17.154.214 #Blocking by Alan - IP TOR
 103.17.154.224 #Blocking by Alan - IP TOR
