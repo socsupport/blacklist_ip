@@ -1,3 +1,5 @@
+147.185.132.22   #Blocking by Noor - IP TOR
+212.86.121.141   #Blocking by Noor - IP TOR
 222.239.169.218  #Blocking by Noor - IP TOR
 23.191.200.108 #Blocking by Noor - IP TOR
 107.172.125.210 #Blocking by Alan - IP TOR
