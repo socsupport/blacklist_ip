@@ -1,3 +1,5 @@
+23.191.200.70 #Blocking by Noor - IP TOR
+31.56.4.49 #Blocking by Noor - IP TOR
 45.132.180.178 #Blocking by Noor - IP TOR
 192.210.214.64 #Blocking by Noor - IP TOR
 185.27.134.201 # #Blocking by Noor - IP IOC Kimsuky APT Group Targeting South Korea Via Email Phishing Campaign
