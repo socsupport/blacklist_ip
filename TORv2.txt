@@ -1,3 +1,4 @@
+15.235.83.130 #Blocking by Noor - IP Intrusion
 107.6.72.228  #Blocking by Noor - IP WAF
 23.191.200.72 #Blocking by Noor - IP TOR
 193.200.221.62  #Blocking by Noor - IP TOR
